@@ -11,9 +11,9 @@
   const NAMES = { JUL: 'July', AUG: 'August', SEP: 'September', OCT: 'October', NOV: 'November', DEC: 'December', JAN: 'January', FEB: 'February', MAR: 'March', APR: 'April', MAY: 'May', JUN: 'June' };
   const YEAR = { JUL: 2026, AUG: 2026, SEP: 2026, OCT: 2026, NOV: 2026, DEC: 2026, JAN: 2027, FEB: 2027, MAR: 2027, APR: 2027, MAY: 2027, JUN: 2027 };
 
-  const ACTIVITY_LOG = 'https://docs.google.com/forms/d/e/1FAIpQLSclvoVBEkWh4qPY6h0NDj7n3cDeB_q7GmmB43xXCjYPbykg6g/viewform';
-  const ACTIVITY_LOG_HELP = 'https://docs.google.com/document/d/153uAXHLMnZElYo6ezPD5DWv4ijlqQDuG/edit';
-  const ACTIVITY_LOG_VIDEO = 'https://drive.google.com/file/d/1Mu9i1M6WozNAb1alQBrZpfIHNhP9r7sB/view';
+  const ACTIVITY_LOG = 'https://drive.google.com/drive/shared-with-me';
+  const ACTIVITY_LOG_HELP = 'https://drive.google.com/file/d/1wE3w2ghB14MHanib6wZi6tfeZ7uS0nns/view';
+  const ACTIVITY_LOG_VIDEO = 'https://drive.google.com/file/d/1Z_qZEgZ_WxMpen9D38edCtivutae30E2/view';
   const MDE_MONITOR_STRATEGY = 'https://www.michigan.gov/mde/-/media/Project/Websites/mde/MICIP/Resources/Monitoring_Strategy_Implementation.docx?hash=2C00C2DE88EDFF34E3E113AD93D79B1E&rev=473b61e16c144c79b42a5698bd7316c7';
   const MICIP_CROSSWALK = 'https://www.michigan.gov/mde/-/media/Project/Websites/mde/MICIP/Resources/MICIP_Crosswalk_with_Title_I.pdf?hash=27464D8A8C422AC0ACA222431EB4169F&rev=9219f94201164b45bdb25de9108776b6';
   const MDE_MONITOR_PLAN ='https://www.michigan.gov/mde/-/media/Project/Websites/mde/MICIP/Resources/Strategy_Implementation_Monitoring_Plan_Template.pdf?hash=8648AEC3FFFD1E70FE6E598623DA83DF&rev=996446c2f4c24f68a2179dab0f75fe1f';
@@ -27,7 +27,7 @@
       priorities: [
         { audience: 'SCHOOL LEADERSHIP', title: 'Annual Title I Meeting', text: 'Help families understand school priorities, Title I supports, and how their input will be used. Keep the required meeting evidence.', actions: [{ type: 'view', view: 'meeting', label: 'Open meeting resources →' }] },
         { audience: 'SCHOOL LEADERSHIP', title: 'Check whether support is reaching scholars', text: 'Compare planned services with actual rosters, schedules, participation, and frequency. Identify one owner and next step for each gap.', actions: [{ type: 'view', view: 'priorities', label: 'Open October implementation check →' }] },
-        { audience: 'FEDERALLY FUNDED STAFF · SUPERVISORS', title: 'Federal Activity Log', text: 'Applicable staff submit one Google Form per completed activity. Supervisors review documentation for completeness, accuracy, and alignment with funded duties.', actions: [{ type: 'link', href: ACTIVITY_LOG, label: 'Complete Activity Log ↗', filled: true }, { type: 'link', href: ACTIVITY_LOG_HELP, label: 'Instructions ↗' }, { type: 'link', href: ACTIVITY_LOG_VIDEO, label: 'Example video ↗' }] }
+        { audience: 'FEDERALLY FUNDED STAFF · SUPERVISORS', title: 'Federal Activity Log', text: 'Federally funded staff complete one tab per week in their own activity log spreadsheet, by the last working day of the week. Supervisors review each log for completeness, accuracy, and alignment with funded duties.', actions: [{ type: 'link', href: ACTIVITY_LOG, label: 'Find my log ↗', filled: true }, { type: 'link', href: ACTIVITY_LOG_HELP, label: 'Instructions ↗' }, { type: 'link', href: ACTIVITY_LOG_VIDEO, label: 'Example video ↗' }] }
       ],
       ongoingActivityLog: false,
       details: [
@@ -149,8 +149,8 @@
           <div class="briefNumber">${String(i + 1).padStart(2, '0')}</div><div class="briefPriorityText"><span class="briefAudience">${esc(p.audience)}</span><h3>${esc(p.title)}</h3>${p.text ? `<p>${esc(p.text)}</p>` : ''}${p.actions.length ? `<div class="briefActions">${p.actions.map(actionHTML).join('')}</div>` : ''}</div>
         </div>`).join('');
       const ongoing = brief.ongoingActivityLog ? `
-        <div class="briefOngoing"><div><span class="briefAudience">KEEP GOING · FEDERALLY FUNDED STAFF</span><h3>Federal Activity Log</h3><p>Submit one Google Form per completed activity. Supervisors keep reviewing for accuracy and alignment with funded duties.</p></div>
-        <div class="briefActions">${actionHTML({ type: 'link', href: ACTIVITY_LOG, label: 'Complete Activity Log ↗', filled: true })}${actionHTML({ type: 'view', view: 'logs', label: 'Help & instructions →' })}</div></div>` : '';
+        <div class="briefOngoing"><div><span class="briefAudience">KEEP GOING · FEDERALLY FUNDED STAFF</span><h3>Federal Activity Log</h3><p>Finish this week's tab in your own activity log by the last working day. Supervisors keep reviewing for accuracy and alignment with funded duties.</p></div>
+        <div class="briefActions">${actionHTML({ type: 'link', href: ACTIVITY_LOG, label: 'Find my log ↗', filled: true })}${actionHTML({ type: 'view', view: 'logs', label: 'Help & instructions →' })}</div></div>` : '';
       mount.innerHTML = `
     <section class="briefIntro" aria-labelledby="briefHeading">
       <div class="briefTopline"><span>TITLE I NOW · MONTHLY ACTION BRIEF</span><span>${esc(upper)}</span></div>
