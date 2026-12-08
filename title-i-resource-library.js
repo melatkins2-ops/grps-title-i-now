@@ -41,7 +41,7 @@
      ['Fiscal, allowability & coding','Use alongside “Can I Buy This With Title I?”—not instead of it.',[
        ['Fiscal monitoring','Fiscal Monitoring Process','Professional learning on fiscal monitoring, internal controls, and common compliance issues.','Fiscal_Monitoring_Process_2025.pdf'],
        ['Orientation','State & Federal Programs 101','The purpose of state and federal programs, Title I basics, schoolwide and targeted assistance, continuous improvement, and evaluation.','State_and_Federal_Programs_101_2025.pptx']],'Can I Buy This With Title I?'],
-     ['Federally funded staffing & documentation','For staff paid in whole or part with federal funds and the internal controls behind salary charges. The GRPS Activity Log Google Form remains the required process.',[
+     ['Federally funded staffing & documentation','For staff paid in whole or part with federal funds and the internal controls behind salary charges. Each federally funded staff member keeps a weekly activity log in their own assigned spreadsheet.',[
        ['Requirements','Time & Effort Reporting','2 CFR 200.430, accurate records of work performed, certification, allocation across funding sources, and deviations from expected work.','Time_and_Effort_Reporting_2025.pptx'],
        ['Resource dashboard','Time & Effort Resource Dashboard','Links and examples for flowcharts, guidance, written processes, quarterly budget meetings, and staff lists by funding source.','Time_and_Effort_Resource_Dashboard_2025.docx']],'Staffing & Documentation'],
      ['Private school equitable services','The current GRPS 2026–27 Private School Technical Assistance Packet is the primary local operating resource.',[
